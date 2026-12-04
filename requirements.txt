@@ -1,0 +1,5 @@
+# Tested with Python 3.15 and the existing random_forest_both.joblib artifact.
+fastapi==0.165.0
+uvicorn==0.55.0
+scikit-learn==1.9.1
+joblib==1.6.0
